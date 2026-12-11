@@ -2,19 +2,19 @@
   "stable": {
     "assets": {
       "mac_arm64": {
-        "sha256": "33d7afd7b0df984a6ff77bdc7e60892d49f8058f515cf36fe0b8caf0a2737c00",
-        "size": 90139962,
-        "url": "https://github.com/VFXToolsltd/pinkpony-releases/releases/download/v4.37.1/PinkPony_v4.37.1_mac_arm64.zip"
+        "sha256": "c9dd0ea9f0049aab60f82bb6886d697f17b81303612f33e4ed23a4e303329d70",
+        "size": 87310774,
+        "url": "https://github.com/VFXToolsltd/pinkpony-releases/releases/download/v4.38.0/PinkPony_v4.38.0_mac_arm64.zip"
       },
       "win_x64": {
-        "sha256": "b96b39336f7acc696219504596e11f7ea4063843484f2077b4fe8e6c8bbbe53a",
-        "size": 114583980,
-        "url": "https://github.com/VFXToolsltd/pinkpony-releases/releases/download/v4.37.1/PinkPony_v4.37.1_win_x64.zip"
+        "sha256": "23cbf19a8229af9896267764d9c15be0c86dee69366cdfb2f1b40d14157dba9d",
+        "size": 111376953,
+        "url": "https://github.com/VFXToolsltd/pinkpony-releases/releases/download/v4.38.0/PinkPony_v4.38.0_win_x64.zip"
       }
     },
-    "notes_url": "https://github.com/VFXToolsltd/pinkpony-releases/releases/tag/v4.37.1",
-    "released": "2026-12-09",
-    "tag": "v4.37.1",
-    "version": "4.37.1"
+    "notes_url": "https://github.com/VFXToolsltd/pinkpony-releases/releases/tag/v4.38.0",
+    "released": "2026-12-11",
+    "tag": "v4.38.0",
+    "version": "4.38.0"
   }
 }
