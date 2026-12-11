@@ -2,7 +2,7 @@
   <img src="docs/PPPS_Splash.png" alt="The Pink Pony Project" width="100%">
 </p>
 
-<h1 align="center">The Pink Pony Production Suite</h1>
+<h1 align="center">The Pink Pony Project</h1>
 
 <p align="center">
   VFX production tracking, financial reporting and delivery tools for episodic and feature work.<br>
