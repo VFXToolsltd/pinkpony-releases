@@ -2,7 +2,7 @@
 
 The CSV tab turns any ShotGrid page saved as a CSV file into a tidy PDF report. You choose the columns, and each shot's picture can go in too.
 
-Each job below lists what to press, in order, and what you'll see when it has worked.
+Press Post on the top bar, then CSV on the row beneath it. Each job below lists what to press, in order, and what you'll see when it has worked.
 
 **Jobs on this tab**
 
@@ -64,4 +64,4 @@ Builds the report and opens it. A Status column's short codes are written out in
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>

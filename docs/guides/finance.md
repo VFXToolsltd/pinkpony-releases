@@ -2,7 +2,7 @@
 
 The Finance tab keeps the show's budget, what has been spent, and what is left. It builds the cost tracker spreadsheet and sends the totals to ShotGrid.
 
-Open the Finance tab. At the top it asks What are you doing? — choose the job below and it walks you through the same steps, ticking each one off as it's done.
+Press Finance on the top bar, then Finance on the row beneath it. Each job is a row: open the one you need and it walks you through the same steps, ticking each one off as it's done.
 
 **Jobs on this tab**
 
@@ -74,6 +74,21 @@ Creates the spreadsheet that goes to the studio: US dollars, dated, no internal 
 **Press:** `Make the studio report`
 
 ✓ When it has worked: The report opens, and is saved in the Studio\_Exports folder.
+
+### 7. Update Netflix's cost detail
+
+Netflix keep their own Cost Detail page for the show. The tracker has a tab in the same shape, filled from the tracker, so updating theirs is copying across.
+
+1. In Netflix's ShotGrid, open the show's Cost Detail page and export it as a CSV file.
+2. Press Update Netflix's cost detail and choose that file.
+3. Open the tracker and go to the Netflix Cost Detail tab: the same rows and columns as Netflix's page, with Committed and Uncommitted from the tracker.
+4. The message lists the accounts that differ. Copy those figures into Netflix's page.
+
+**Press:** `Update Netflix's cost detail`
+
+*You can skip this step when it doesn't apply — press “Skip this step”.*
+
+✓ When it has worked: A green message lists the accounts to change on Netflix's side.
 
 
 <a id="finance-reissue"></a>
@@ -237,4 +252,4 @@ Shows you exactly what will change first. Nothing is sent until you say yes.
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>

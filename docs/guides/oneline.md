@@ -2,7 +2,7 @@
 
 The Oneline tab turns production's oneline schedule into ShotGrid's shoot days, so every day knows its scenes and locations.
 
-Open the Oneline tab. At the top it asks What are you doing? — choose the job below and it walks you through the same steps, ticking each one off as it's done.
+Press Prep on the top bar, then Oneline on the row beneath it. Each job is a row: open the one you need and it walks you through the same steps, ticking each one off as it's done.
 
 **Jobs on this tab**
 
@@ -109,4 +109,4 @@ Updates the existing shoot days — nothing new is created.
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>

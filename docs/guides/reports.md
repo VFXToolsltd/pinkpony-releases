@@ -1,13 +1,13 @@
 # Reports: how to
 
-The Reports tab makes the show's reports from the last update from ShotGrid: cost workbooks and PDFs, hot costs, vendors and shot lists. Two buttons at the top right of the window open the reports for producers and executives, and Report Studio for designing your own.
+The Reports tab makes the show's reports from the last update from ShotGrid: cost workbooks and PDFs, hot costs, vendors and shot lists. The ⋯ menu at the top right of the window opens the reports for producers and executives (Stakeholder reports), and Report Studio for designing your own.
 
-Each job below lists what to press, in order, and what you'll see when it has worked.
+Press Finance on the top bar, then Reports on the row beneath it. Each job below lists what to press, in order, and what you'll see when it has worked.
 
 **Jobs on this tab**
 
 - [Weekly reports](#reports-weekly) — Once a week, or whenever the cost figures are needed.
-- [Hot costs](#reports-hot-costs) — When shots are flagged for cost: the Home tab shows a Hot Costs banner.
+- [Hot costs](#reports-hot-costs) — When shots are flagged for cost: Home's Needs you list shows a hot costs line.
 - [Vendors, bids and turnover](#reports-vendors) — When someone asks what has been awarded, what is out for bid, or what has been handed over.
 - [Shot lists for the team](#reports-shots) — Whenever the coordinators need a list of shots. No money is shown.
 - [Series Overview workbook](#reports-series) — When someone needs the whole series in one spreadsheet.
@@ -35,7 +35,7 @@ Saves to this computer any shot picture the reports don't have yet, so every sho
 
 ### 2. Make the weekly reports
 
-Gets the latest from ShotGrid itself, then makes an Excel workbook per episode, the Budget Overview PDF, a Financial Comparison PDF per episode and a check file of every shot's cost. Each of the first three also has its own button under Financial Reports.
+Gets the latest from ShotGrid itself, then makes an Excel workbook per episode, the Budget Overview PDF, a Financial Comparison PDF per episode and a check file of every shot's cost. Each of the first three also has its own button in this row.
 
 1. The Financial Comparison shows each shot's cost and status now against the previous update from ShotGrid, whoever made it.
 2. For the whole set at once (the weekly reports plus the shot and hot cost PDFs, turnover, vendor award, bidding and package reports), press Run All Reports instead. It takes a few minutes.
@@ -55,7 +55,7 @@ Opens the reports folder. Today's reports are in the folder with today's date.
 
 ## Hot costs
 
-*When: When shots are flagged for cost: the Home tab shows a Hot Costs banner.*
+*When: When shots are flagged for cost: Home's Needs you list shows a hot costs line.*
 
 The shots flagged for cost, per episode and all together.
 
@@ -159,7 +159,7 @@ Every shot grouped by episode, with its picture, description and latest version.
 
 ### 3. Shots waiting for review
 
-The shots delivered and waiting for their final frames to be reviewed, with each episode's tech fixes at the end. The vendors' notes come from the last work brief made on the Brief tab.
+The shots delivered and waiting for their final frames to be reviewed, with each episode's tech fixes at the end. The vendors' notes come from the last work brief made on the Brief tab (Post → Brief).
 
 **Press:** `Pending EXR Review`
 
@@ -212,7 +212,7 @@ Find finished shots whose cost to date doesn't match their full cost, and correc
 
 ### 1. Switch it on (once)
 
-In Settings (the gear button at the top right), on the Budget tab, tick Include Cost to Date (CTD) in financial reports, then press Save Changes.
+In Settings (⋯ at the top right of the window, then Settings), on the Budget tab, tick Include Cost to Date (CTD) in financial reports, then press Save Changes.
 
 **Press:** `Settings`
 
@@ -284,9 +284,9 @@ The contact sheet and hot cost pages show each shot's picture.
 
 ### 3. Open the list of reports
 
-Press the bookshelf button at the top right of the window, beside Settings. Some projects show only some of the reports.
+Press ⋯ at the top right of the window, then Stakeholder reports. Some projects show only some of the reports.
 
-**Press:** `Stakeholder Reports`
+**Press:** `Stakeholder reports`
 
 ### 4. Make the report you need
 
@@ -298,7 +298,7 @@ Press a report's button. It's made and opens in your web browser.
 4. Vendor Scorecard: each vendor's shots and costs, by status.
 5. Hot Cost Alert Summary: the shots flagged for cost, largest first.
 6. Episode Progress Contact Sheet: every shot's picture and status, by episode.
-7. Notes & Feedback Digest: the last week's notes, from the last work brief made on the Brief tab.
+7. Notes & Feedback Digest: the last week's notes, from the last work brief made on the Brief tab (Post → Brief).
 
 ✓ When it has worked: A message says your report is ready and open.
 
@@ -321,7 +321,7 @@ Build a report section by section in Report Studio. No code is needed.
 
 ### 1. Open Report Studio
 
-Press the pencil button at the top right of the window, beside the bookshelf. It lists the stored designs.
+Press ⋯ at the top right of the window, then Report Studio. It lists the stored designs.
 
 **Press:** `Report Studio`
 
@@ -382,7 +382,7 @@ Give an AI assistant a brief, then bring its design back in. The app itself neve
 
 ### 1. Open Report Studio
 
-Press the pencil button at the top right of the window.
+Press ⋯ at the top right of the window, then Report Studio.
 
 **Press:** `Report Studio`
 
@@ -428,4 +428,4 @@ Choose the design in the list and press Render Selected.
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>

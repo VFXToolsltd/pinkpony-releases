@@ -2,7 +2,7 @@
 
 The Script tab reads production's draft scripts: a spreadsheet of every scene, the files that bring ShotGrid's Scenes up to date, and a picture of each scene for its thumbnail.
 
-Open the Script tab. At the top it asks What are you doing? — choose the job below and it walks you through the same steps, ticking each one off as it's done.
+Press Prep on the top bar, then Script on the row beneath it. Each job is a row: open the one you need and it walks you through the same steps, ticking each one off as it's done.
 
 **Jobs on this tab**
 
@@ -98,4 +98,4 @@ Choose one of the show's scripts. The app measures it, reads it in front of you 
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>

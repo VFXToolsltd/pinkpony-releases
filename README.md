@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/PPPS_Splash.png" alt="The Pink Pony Production Suite" width="100%">
+  <img src="docs/PPPS_Splash.png" alt="The Pink Pony Project" width="100%">
 </p>
 
 <h1 align="center">The Pink Pony Production Suite</h1>
@@ -33,9 +33,13 @@ One desktop app for the VFX production office. It keeps a local copy of the show
 makes — schedules, scripts, set reports, budgets, invoices — and sends the results
 back to ShotGrid, after showing you a preview first.
 
+The tabs are grouped by production phase along the top bar — **Home, Prep, Shoot,
+Post, Finance** — with Settings, Report Studio and Tools under the **⋯** button at
+the top right.
+
 | Tab | What it's for |
 |-----|---------------|
-| **Home** | The show at a glance: shots, progress, budget spend and hot costs. One button brings everything up to date from ShotGrid, and two more make the packs the crew open on their phones. |
+| **Home** | The show at a glance: four tiles (ShotGrid, the next shoot day, questions waiting, the budget) and a **Needs you** list of everything waiting on a person. One button brings everything up to date from ShotGrid, and two more make the packs the crew open on their phones. |
 | **Reports** | Stakeholder reports for producers and the studio: Weekly Overview, budget gauges, burn-down, vendor scorecard, hot-cost alerts, progress sheet, notes digest and the cost report. **Report Studio** lets you design your own layouts. |
 | **Finance** | The studio's locked budget, the cost tracker spreadsheet, the accounts team's spending report and every PO, invoice and quote — each becomes its ShotGrid record, checked before it's sent. |
 | **Brief** | A work brief from a review playlist or whole sequences: each shot's latest picture, brief, notes and drawings, as a spreadsheet and a PDF. |
@@ -43,7 +47,8 @@ back to ShotGrid, after showing you a preview first.
 | **CSV** | Any ShotGrid page saved as a CSV becomes a tidy PDF report, shot pictures included. |
 | **Oneline** | Production's oneline schedule PDF becomes ShotGrid's shoot days, each with its scenes and locations. |
 | **Script** | Draft scripts become a scene-by-scene breakdown and bring ShotGrid's Scenes up to date, with a picture of each scene from the script. |
-| **Board** | The unit board and unit map for the crew, and the post schedule as a printable calendar and in ShotGrid. |
+| **Board** | The unit board and unit map for the crew. |
+| **Schedule** | The post schedule as a printable month-by-month calendar and in ShotGrid. |
 | **Plan** | A forward look for each shoot day and unit — what VFX need from each department — as an email or a PDF. |
 | **Movs** | A list of every movie in a folder with its shot name, version and length. |
 | **Onset** | The day's set paperwork gathered into one master spreadsheet and sent to ShotGrid as slates and clips — with every disagreement between reports raised as a question for a person to answer, never guessed. |
@@ -51,7 +56,7 @@ back to ShotGrid, after showing you a preview first.
 | **Settings** | Each show's setup: the ShotGrid login, folders, budget figures, report colours, moving a setup to another machine, and the update check. |
 
 Nothing is sent to ShotGrid without a preview first, and every job on the
-Finance, Oneline, Script and Onset tabs opens on a step-by-step checklist.
+Finance, Oneline, Script and Onset tabs is a row that walks you through its steps.
 
 ---
 
@@ -60,6 +65,12 @@ Finance, Oneline, Script and Onset tabs opens on a step-by-step checklist.
 Highlights from the latest releases. Each release's own notes are on the
 [Releases](../../releases) page.
 
+- **A new layout** (V4.38) — tabs grouped by phase on one top bar (Home, Prep,
+  Shoot, Post, Finance), Home's tiles and Needs you list, each job a row that
+  opens in place, the log down the right, and a new icon.
+- **Updates on the Mac work** (V4.38) — the Mac app could never reach the update
+  service, so it always said "No update found". Install V4.38 on a Mac by hand
+  once; after that, Check for Updates works.
 - **Slate sheets** (V4.35) — a VFX data sheet per slate for the director, DOP and
   VFX supervisor: the whole frame, camera and lens for each camera, takes and
   notes. Choose the slates by pasting a list, ticking them in a window, by episode
@@ -186,8 +197,8 @@ No Python or other runtime is required — everything is bundled.
 
 ## Updating
 
-**The app never checks for updates on its own.** When you want to check, open
-**Settings → Check for Updates…**. If a newer build exists it tells you the
+**The app never checks for updates on its own.** When you want to check, press
+**⋯** at the top right, then **Settings → Application → Check for Updates…**. If a newer build exists it tells you the
 version and offers to download and install it for you; you confirm before
 anything is replaced, and your previous version is kept as a backup in case the
 new one won't start.
@@ -227,7 +238,7 @@ match, the file is intact.
 | macOS: *"…is damaged and can't be opened"* | Run the `xattr -cr` command in [Install → macOS](#macos). It's the unsigned-app warning, not a corrupt file. |
 | Windows: *"Windows protected your PC"* | Click **More info → Run anyway**, or Unblock the zip before extracting (step 2 above). |
 | App won't start after an update | Your previous version is kept alongside the new one. The app restores it automatically if the new build fails to launch; if not, delete the new folder and unzip the previous release again. |
-| "Check for Updates" says nothing found | You're on the latest build — or the machine is offline. The app never blocks on this; it just carries on. |
+| "Check for Updates" says nothing found | You're on the latest build. If the app can't reach the update service it says so instead (from V4.38; on a Mac before V4.38 it always said nothing found — install V4.38 by hand once). |
 | Reports or sync fail | Confirm the ShotGrid URL and credentials in **Settings**, then run a sync. The log at `~/.shotgrid_sync_tool/logs/` records the reason. |
 
 ---

@@ -1,8 +1,8 @@
 # Home: how to
 
-The Home tab shows where the project stands at a glance — shots, progress, budget spend and hot costs — and brings in the latest from ShotGrid. It also makes the packs the crew open on their phones.
+Home shows where the project stands at a glance: four tiles (ShotGrid, the next shoot day, questions waiting and the budget) and Needs you, everything waiting on a person. It brings in the latest from ShotGrid and makes the packs the crew open on their phones.
 
-Each job below lists what to press, in order, and what you'll see when it has worked.
+Press Home on the top bar. Each job below lists what to press, in order, and what you'll see when it has worked.
 
 **Jobs on this tab**
 
@@ -24,14 +24,14 @@ Downloads the newest shots, versions, costs and schedule to this computer. Every
 
 **Press:** `Sync Now`
 
-✓ When it has worked: The line under the project name says when it last updated, and how many shots and versions came in.
+✓ When it has worked: The ShotGrid tile says when it last updated, and how many shots and versions came in.
 
-### 2. Look over the cards
+### 2. Look over the tiles and Needs you
 
-Shots, Finalled, In Progress and Waiting count the shots by their ShotGrid status. Budget Spend is what has been spent against the budget set in Settings: green, amber past 85%, red once over.
+Four tiles show where the project stands: ShotGrid (how fresh this computer's copy is), the next shoot day, questions waiting, and the budget. A coloured dot says how each one is: green all clear, blue the next thing, amber something to look at, red something stopped or over budget.
 
-1. A Hot Costs banner means shots are flagged for cost: it says how many, and what they add up to.
-2. An After Action reports banner means day reports are waiting on the Onset tab.
+1. Needs you lists everything across Pink Pony waiting on a person, worst first: questions that stop a send, accounts over budget, hot costs, After Action reports to make, and any checklist job left half done.
+2. Press a line to go straight to the tab it belongs to.
 
 ### 3. Open the Weekly Overview
 
@@ -62,11 +62,11 @@ The pack is a snapshot of the last sync, so bring it up to date first.
 
 **Press:** `Sync Now`
 
-✓ When it has worked: The line under the project name says when it last updated.
+✓ When it has worked: The ShotGrid tile on Home says when it last updated.
 
 ### 2. Point it at the script pages (once, if needed)
 
-Only on a computer that didn't read the scripts itself: press the page button beside Make the phone pack and choose the folder the Script tab saved into (a copy on a shared drive will do). It is remembered for this project.
+Only on a computer that didn't read the scripts itself: press the page button beside Make the phone pack and choose the folder the Script tab (Prep → Script) saved into (a copy on a shared drive will do). It is remembered for this project.
 
 ✓ When it has worked: A message says where the sides will come from.
 
@@ -100,7 +100,7 @@ So every slate, take and picture is today's.
 
 **Press:** `Sync Now`
 
-✓ When it has worked: The line under the project name says when it last updated.
+✓ When it has worked: The ShotGrid tile on Home says when it last updated.
 
 ### 2. Make the pack
 
@@ -128,4 +128,4 @@ Open the pack in the wrangle app on the phone. No costs go in it.
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>

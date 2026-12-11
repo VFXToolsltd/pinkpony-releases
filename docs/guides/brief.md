@@ -2,7 +2,7 @@
 
 The Brief tab makes a work brief from a ShotGrid playlist or sequence: each shot's latest picture, brief, notes and drawings, as a spreadsheet and a PDF.
 
-Each job below lists what to press, in order, and what you'll see when it has worked.
+Press Post on the top bar, then Brief on the row beneath it. Each job below lists what to press, in order, and what you'll see when it has worked.
 
 **Jobs on this tab**
 
@@ -104,4 +104,4 @@ Makes the PDF in the layout chosen under PDF Layout, from what was last fetched.
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>

@@ -1,8 +1,8 @@
 # Settings: how to
 
-Settings opens from the gear button at the top right of the window (its title bar says Manage Projects). It holds each show's setup: the ShotGrid login, folders, budget figures and how reports look. It also moves a setup between machines and checks for updates.
+Settings opens from the ⋯ menu at the top right of the window (its title bar says Manage Projects). It holds each show's setup: the ShotGrid login, folders, budget figures and how reports look. It also moves a setup between machines and checks for updates.
 
-Each job below lists what to press, in order, and what you'll see when it has worked.
+Press ⋯ at the top right of the window, then Settings. Each job below lists what to press, in order, and what you'll see when it has worked.
 
 **Jobs on this tab**
 
@@ -32,7 +32,7 @@ Name the show, connect to ShotGrid, set its budget, then fill in its folders.
 
 ### 1. Start a new project
 
-Open Settings with the gear button. On the Project tab, under Actions, press New Project.
+Open Settings from the ⋯ menu at the top right of the window. On the Project tab, under Actions, press New Project.
 
 1. At the very first start, closing this window without creating a project closes the app.
 
@@ -96,7 +96,7 @@ Change which show the whole app is working on.
 
 ### 1. Pick the show
 
-Choose it from the PROJECT list at the top left of the window, and every tab then works on that show. Settings has the same list at its top, with a Switch button.
+Choose it from the project button at the top left of the window (the show's name and its coloured dot), and every tab then works on that show. Settings has the same list at its top, with a Switch button.
 
 1. Save any changes in Settings first: switching drops anything unsaved.
 2. The list can't be changed while a job is running. Wait for it to finish.
@@ -160,7 +160,7 @@ Settings has no test button, so press Sync Now on the Home tab. If the login is 
 
 **Press:** `Sync Now`
 
-✓ When it has worked: The Home tab says Last updated from ShotGrid with today's time.
+✓ When it has worked: The ShotGrid tile on Home says Synced just now.
 
 
 <a id="settings-budget"></a>
@@ -169,7 +169,7 @@ Settings has no test button, so press Sync Now on the Home tab. If the login is 
 
 *When: When the show's budget per episode, overheads or currency changes.*
 
-The figures the Home tab and the reports measure spending against. The Finance tab's locked budget is separate and is loaded on that tab.
+The figures Home's Budget tile and the reports measure spending against. The Finance tab's locked budget is separate and is loaded on that tab.
 
 ### 1. Check the show's type
 
@@ -314,7 +314,7 @@ Saves the sheet's address with the show.
 
 ### 4. Share the sheet
 
-In Google Sheets, share the sheet with that Google account as an Editor and with the outside parties as Viewers. It is only updated when 'Also publish to the shared Google Sheet' is ticked on the Onset tab.
+In Google Sheets, share the sheet with that Google account as an Editor and with the outside parties as Viewers. It is only updated when 'Also publish to the shared Google Sheet' is ticked on the Onset tab (Shoot → Onset).
 
 1. Anyone who needs the Search tab's box needs edit access. Every tab warns that changes are overwritten.
 
@@ -384,7 +384,7 @@ Press Sync Now on the Home tab.
 
 **Press:** `Sync Now`
 
-✓ When it has worked: The Home tab says Last updated from ShotGrid with today's time.
+✓ When it has worked: The ShotGrid tile on Home says Synced just now.
 
 
 <a id="settings-custom-entities"></a>
@@ -424,7 +424,7 @@ Press Sync Now on the Home tab.
 
 **Press:** `Sync Now`
 
-✓ When it has worked: The Home tab says Last updated from ShotGrid with today's time.
+✓ When it has worked: The ShotGrid tile on Home says Synced just now.
 
 
 <a id="settings-statuses"></a>
@@ -476,7 +476,7 @@ Press Check for Updates…. It only reads which version is newest, and nothing d
 
 **Press:** `Check for Updates…`
 
-✓ When it has worked: A message says No update found, or which version is available.
+✓ When it has worked: A message says No update found, or which version is available. If the update service can't be reached, it says that instead.
 
 ### 3. Download it
 
@@ -524,4 +524,4 @@ Pick the show in the Project list at the top of Settings, press Delete Project a
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>

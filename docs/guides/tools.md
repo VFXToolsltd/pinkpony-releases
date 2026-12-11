@@ -1,8 +1,8 @@
 # Tools: how to
 
-The Tools tab opens the separate VFX tools that work alongside this app, each in its own window. It only starts them: each tool is installed on the computer on its own.
+Tools opens the separate VFX tools that work alongside this app, each in its own window. It only starts them: each tool is installed on the computer on its own.
 
-Each job below lists what to press, in order, and what you'll see when it has worked.
+Press ⋯ at the top right of the window, then Tools. Each job below lists what to press, in order, and what you'll see when it has worked.
 
 **Jobs on this tab**
 
@@ -28,7 +28,7 @@ Each tool is its own program and comes with an install script. Run it once on th
 
 If the card says Not found, its Launch button can't be pressed. Press the card's magnifying-glass button and choose the tool's program file.
 
-1. On the Tools tab, find the tool's card.
+1. On the Tools page, find the tool's card.
 2. Press the magnifying-glass button.
 3. Open the folder the tool was installed in and choose its program file (it ends in .py).
 4. To check, the folder button opens the folder the card now points at. Wrong one? Press the magnifying-glass button again and choose the right file.
@@ -50,7 +50,7 @@ Open the Onset Collator. It gathers the set's camera reports into one Excel work
 
 Starts the tool in its own window, where the collating is done. Closing this app leaves the tool open.
 
-1. On the Tools tab, find the Onset Collator card.
+1. On the Tools page, find the Onset Collator card.
 2. If it says Not found, set it up first (Set up a tool on this computer).
 3. Press Launch, then work in the tool's own window.
 
@@ -71,7 +71,7 @@ Open the Storyboard Splitter. It cuts a storyboard PDF into one named picture pe
 
 Starts the tool in its own window, where the splitting is done. Closing this app leaves the tool open.
 
-1. On the Tools tab, find the Storyboard Splitter card.
+1. On the Tools page, find the Storyboard Splitter card.
 2. If it says Not found, set it up first (Set up a tool on this computer).
 3. Press Launch, then work in the tool's own window.
 
@@ -92,7 +92,7 @@ Open the prep schedule scanner. It compares each day's prep schedule PDF with th
 
 Its card is the one with the calendar icon. It starts in its own window, and closing this app leaves it open.
 
-1. On the Tools tab, find the card with the calendar icon.
+1. On the Tools page, find the card with the calendar icon.
 2. If it says Not found, set it up first (Set up a tool on this computer).
 3. Press Launch, then work in the tool's own window.
 
@@ -107,13 +107,13 @@ Its card is the one with the calendar icon. It starts in its own window, and clo
 
 *When: When a batch of submissions goes to ShotGrid through the standalone uploader.*
 
-Open the SG Submissions Uploader, the standalone uploader for sending submissions to ShotGrid in a batch. This app also has its own Upload tab.
+Open the SG Submissions Uploader, the standalone uploader for sending submissions to ShotGrid in a batch. This app also has its own Upload tab (Post → Upload).
 
 ### 1. Open the SG Submissions Uploader
 
 Starts the uploader in its own window. Closing this app leaves it open.
 
-1. On the Tools tab, find the SG Submissions Uploader card.
+1. On the Tools page, find the SG Submissions Uploader card.
 2. If it says Not found, set it up first (Set up a tool on this computer).
 3. Press Launch, then work in the uploader's own window.
 
@@ -133,4 +133,4 @@ Starts the uploader in its own window. Closing this app leaves it open.
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>

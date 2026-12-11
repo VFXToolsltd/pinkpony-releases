@@ -2,7 +2,7 @@
 
 The Movs tab lists every movie (.mov) file in a folder with the shot each one belongs to, its version and its length, and saves the list as a CSV. The folder is only read.
 
-Each job below lists what to press, in order, and what you'll see when it has worked.
+Press Post on the top bar, then Movs on the row beneath it. Each job below lists what to press, in order, and what you'll see when it has worked.
 
 **Jobs on this tab**
 
@@ -20,7 +20,7 @@ List every .mov in a folder with its shot, check the names, and save the list as
 
 On the Home tab, press Sync Now, so the list can say which shots ShotGrid has. Skip this if you only need the list.
 
-✓ When it has worked: The Home tab says when it last updated.
+✓ When it has worked: The ShotGrid tile on Home says when it last updated.
 
 ### 2. Choose the folder
 
@@ -67,4 +67,4 @@ Saves the list as a CSV, adding each file's folder, duration, notes and full pat
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>

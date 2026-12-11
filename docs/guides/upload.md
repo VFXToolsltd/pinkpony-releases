@@ -2,7 +2,7 @@
 
 The Upload tab sends a delivery folder to ShotGrid: movies go on their shots (or slates), PO, invoice and bid documents onto their records, and frame sequences are noted but never uploaded. You see where every file goes before anything is sent.
 
-Each job below lists what to press, in order, and what you'll see when it has worked.
+Press Post on the top bar, then Upload on the row beneath it. Each job below lists what to press, in order, and what you'll see when it has worked.
 
 **Jobs on this tab**
 
@@ -101,4 +101,4 @@ Lists, in order, what each kind of file is recognised by. The first rule that fi
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>

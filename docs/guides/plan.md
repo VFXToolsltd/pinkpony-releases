@@ -2,7 +2,7 @@
 
 The Plan tab is where you write what VFX needs on each coming shoot day and turn it into a ready forward-look email or a PDF. Nothing is ever sent from the app and nothing goes to ShotGrid. You copy the email into your own mail.
 
-Each job below lists what to press, in order, and what you'll see when it has worked.
+Press Prep on the top bar, then Plan on the row beneath it. Each job below lists what to press, in order, and what you'll see when it has worked.
 
 **Jobs on this tab**
 
@@ -160,4 +160,4 @@ Once you've sent the email from your own mail, mark it here and confirm. If a pl
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>

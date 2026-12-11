@@ -2,7 +2,7 @@
 
 The Onset tab gathers each shoot day's set paperwork and sends the slates and clips to ShotGrid.
 
-Open the Onset tab. At the top it asks What are you doing? — choose the job below and it walks you through the same steps, ticking each one off as it's done.
+Press Shoot on the top bar, then Onset on the row beneath it. Each job is a row: open the one you need and it walks you through the same steps, ticking each one off as it's done.
 
 **Jobs on this tab**
 
@@ -221,9 +221,10 @@ Opens the list of slates. Paste a list of slates into the search bar, choose an 
 
 1. Press Make slate sheets…
 2. Paste a list (from an email or a spreadsheet — 'VXX29, A, B' means VXX29, VXX29A and VXX29B), choose an episode, or press Use an EDL… and choose the editor's EDL.
-3. Press Tick all shown, or tick the slates you want one by one.
-4. To have them in one file, tick Put them all in one PDF. If Content Hub has delivered a pull for these slates, press Pictures from a delivered pull… and choose its folder.
-5. Press Make the sheets, then choose where to save them — a file name for one PDF, or a folder for a PDF per slate. Nothing is kept anywhere else.
+3. For one clip instead of a whole slate, give its name (119K\_01 or 119H\_02C) or its camera file. If several cameras shot that take you are asked which.
+4. Press Tick all shown, or tick the slates you want one by one.
+5. To have them in one file, tick Put them all in one PDF. If Content Hub has delivered a pull for these, press Pictures from a delivered pull… and choose its folder.
+6. Press Make the sheets, then choose where to save them — a file name for one PDF, or a folder for a PDF per slate. Nothing is kept anywhere else.
 
 **Press:** `Make slate sheets…`
 
@@ -311,4 +312,4 @@ Open the newest reports and read them through before telling people they're ther
 
 ---
 
-<sub>Generated 22 November 2026 for V4.35.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
+<sub>Generated 11 December 2026 for V4.38.0 from the app's own step lists, so the steps match the buttons in that version.</sub>
